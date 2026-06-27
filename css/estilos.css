@@ -1,0 +1,334 @@
+*{
+    /*todo o site ficar colado na borda pra evitar tarjas brancas*/
+    margin: 0px;
+}
+
+a{
+    /*cor das opções do menu inicial*/
+    color: #887751;
+}
+
+footer{
+    position: absolute;
+    bottom: 15px;
+    left: 90px;
+}
+
+
+#primeira{
+    background-image: url(../imagens/aresiniciofundo.jpg);
+    /*imagem não fica duplicando*/
+    background-repeat: no-repeat;
+    
+    /*centralizar imagem*/
+    background-position: center;
+    
+    /*imagem cobre todo o espaço da tela sem distorcer*/
+    background-size: cover;
+
+    /*descola as coisas da borda da tela*/
+    padding: 10px;
+
+    /*pra imagem ocupar todo o monitor (pelo menos no meu aqui em casa deu certo*/
+    height: 945px;
+}
+
+#segunda{
+    background-image: url(../imagens/aresorigemfundo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 10px;
+    height: 945px;
+}
+
+#terceira{
+    background-image: url(../imagens/aresjogofundo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 10px;
+    height: 945px;
+}
+
+#quarta{
+    background-image: url(../imagens/areshqfundo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 10px;
+    height: 945px;
+}
+
+#quinta{
+    background-image: url(../imagens/aresfilmesfundo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 10px;
+    height: 960px;
+}
+
+
+
+
+#bustoinicio{       /*tamanho da imagem*/
+    width: 600px;
+    position: absolute;
+    left: 100px;
+}
+
+#bustoorigem{
+    width: 800px;
+}
+
+#aresrpg{
+    width: 650px;
+}
+
+
+
+
+#estrela1{
+    position: absolute;
+    bottom: -20px;
+    right: 15px;
+}
+
+#estrelas2{
+    position: absolute;
+    bottom: -990px;
+    right: 15px;
+}
+
+#estrelas3{
+    position: absolute;
+    bottom: -375px;
+    right: -40px;
+}
+
+#estrelas4{
+    position: absolute;
+    bottom: 0px;
+    right: -40px;
+}
+
+#estrelas5{
+    position: absolute;
+    bottom: -0px;
+    right: -40px;
+}
+
+.estrelas{          /*aumenta o tamanho das estrelas conta-páginas e deixa a direita do site*/
+    font-size: 100px;
+    justify-content: right;
+}
+
+.fonte1{            /*fonte normal do site inserida no head por link externo da internet*/
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 30px;
+    color: #887751;
+}
+
+.fonte2{            /*fonte menor e de cor diferente para as referências do deus*/
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 25px;
+    color: #FFB000;
+}
+
+
+
+
+header {            /*posição do menu*/
+    padding: 25px 20px;
+    display: flex; /*usei pra conseguir posicionar as coisas dentro do header como eu quisesse*/
+    justify-content: space-between; /*pra deixar o menu na esquerda e a logo na direita*/
+}
+
+header a:hover{     /*hover faz as opções do menu só ficarem brancas quando colocar o mouse em cima*/
+    color: #ffffff;
+    transition: 0.3s; /*vai da cor original pro branco em uma transição de 0.3 segundos*/
+}
+
+header img{         /*tamanho da logo no menu*/
+    width: 140px;
+}
+
+
+
+
+
+#caixa1{            /*caixa 1 que o texto 1 e imagem inicial vai estar dentro*/
+    position: relative; /*usei relative para servir de referência para os outros elementos dentro dele com position: absolute;*/
+    width: 1500px;
+    height: 600px;
+}
+
+#posicaotexto1{          /*posicao do texto 1 dentro da caixa1*/
+    position: absolute;
+    bottom: 80px;
+    left: 900px;
+}
+
+.posicaotitulo1{/*posicao do titulo 1 dentro da caixa (é uma class pois já tem o id para conectar com o menu e deu interferência*/
+    position: absolute;
+    bottom: 450px;
+    left: 1100px;
+}
+
+
+
+
+
+#caixa2{            /*caixa 2 que o texto 2 e imagem 2 vai estar dentro*/
+    position: relative;
+    width: 1843px;
+    height: 600px;
+}
+
+#posicaotexto2{
+    position: absolute;
+    bottom: 30px;
+    left: 130px;
+}
+
+.posicaotitulo2{/*posicao do titulo 2 dentro da caixa (é uma class pois já tem o id para conectar com o menu e deu interferência*/
+    position: absolute;
+    bottom: 450px;
+    left: 80px;
+}
+
+#imagem2{          /*posicao da imagem 2 dentro da caixa2*/
+    position: absolute;
+    bottom: -260px;
+    right: 0px;
+}
+
+#signatures{
+    position: absolute;
+    left: 135px;
+    top: 1690px;
+}
+
+#signaturesimagem{
+    position: absolute;
+    width: 650px;
+    left: 280px;
+    top: 1500px;
+}
+
+
+
+
+
+#caixa3{
+    position: relative;
+    width: 1800px;
+    height: 600px;
+}
+
+#posicaotexto3{
+    position: absolute;
+    top: 190px;
+    left: 80px;
+}
+
+.posicaotitulo3{
+    position: absolute;
+    left: 720px;
+    top: 30px;
+}
+
+#posicaovideogames{
+    position: absolute;
+    left: 795px;
+    top: 130px;
+}
+
+#meumano{
+    position: absolute;
+    right: 100px;
+    bottom: -250px;
+}
+
+#nickgamer{
+    position: absolute;
+    bottom: -330px;
+    left: 120px;
+    font-size: 20px;
+}
+
+.imagem3{
+    position: absolute;
+    right: 10px;
+    top: 150px;
+}
+
+
+
+
+
+#caixa4{
+    position: relative;
+    width: 1800px;
+    height: 970px;
+}
+
+#posicaotexto4{
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    font-size: 30px;
+}
+
+#posicaolivroshq{
+    position: absolute;
+    left: 740px;
+    top: 30px;
+    font-size: 70px;
+}
+
+#posicaopilhalivros{
+    position: absolute;
+    right: 10px;
+    top: 100px;
+    width: 700px;
+}
+
+#leitorsn{
+    position: absolute;
+    bottom: 100px;
+    left: 180px;
+    font-size: 25px;
+}
+
+
+
+
+
+#caixa5{
+    position: relative;
+    width: 1800px;
+    height: 970px;
+}
+
+#posicaotexto5{
+    position: absolute;
+    left: 50px;
+    top: 150px;
+    font-size: 30px;
+}
+
+#posicaofilmeserie{
+    position: absolute;
+    left: 700px;
+    top: 30px;
+    font-size: 70px;
+}
+
+#posicaoitenscinema{
+    position: absolute;
+    top: 90px;
+    right: 0px;
+    width: 800px;
+}
